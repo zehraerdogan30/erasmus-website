@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vienna – My Erasmus Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="logo">My Erasmus Gallery</div>
+  <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+  <nav class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html" class="active">Gallery</a>
+  </nav>
+</header>
+
+<main class="page">
+  <section class="page-section">
+    <h1>Vienna, Austria</h1>
+    <p>Winter and Christmas vibes in Vienna.</p>
+
+    <div class="gallery">
+      <article class="photo-card"><img src="Data/vienna1.jpg" alt="Vienna 1" /></article>
+      <article class="photo-card"><img src="Data/vienna2.jpg" alt="Vienna 2" /></article>
+      <article class="photo-card"><img src="Data/vienna3.jpg" alt="Vienna 3" /></article>
+      <article class="photo-card"><img src="Data/vienna4.jpg" alt="Vienna 4" /></article>
+      <article class="photo-card"><img src="Data/vienna6.jpg" alt="Vienna 6" /></article>
+      <article class="photo-card"><img src="Data/vienna7.jpg" alt="Vienna 7" /></article>
+    </div>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" aria-label="Close slideshow">×</button>
+    <button class="lightbox-prev" aria-label="Previous image">‹</button>
+    <img class="lightbox-image" src="" alt="" />
+    <p class="lightbox-caption"></p>
+    <button class="lightbox-next" aria-label="Next image">›</button>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <p>© 2026 Zehra Erdoğan – Erasmus Travel Gallery</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

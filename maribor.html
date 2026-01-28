@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maribor – My Erasmus Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="logo">My Erasmus Gallery</div>
+  <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+  <nav class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html" class="active">Gallery</a>
+  </nav>
+</header>
+
+<main class="page">
+  <section class="page-section">
+    <h1>Maribor, Slovenia</h1>
+    <p>Memories from my Erasmus hometown.</p>
+
+    <div class="gallery">
+      <article class="photo-card"><img src="Data/maribor1.jpg" alt="Maribor 1" /></article>
+      <article class="photo-card"><img src="Data/maribor2.jpg" alt="Maribor 2" /></article>
+      <article class="photo-card"><img src="Data/maribor3.jpg" alt="Maribor 3" /></article>
+      <article class="photo-card"><img src="Data/maribor4.jpg" alt="Maribor 4" /></article>
+      <article class="photo-card"><img src="Data/maribor5.jpg" alt="Maribor 5" /></article>
+      <article class="photo-card"><img src="Data/maribor6.jpg" alt="Maribor 6" /></article>
+      <article class="photo-card"><img src="Data/maribor7.jpg" alt="Maribor 7" /></article>
+      <article class="photo-card"><img src="Data/maribor8.jpg" alt="Maribor 8" /></article>
+      <article class="photo-card"><img src="Data/maribor9.jpg" alt="Maribor 9" /></article>
+    </div>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" aria-label="Close slideshow">×</button>
+    <button class="lightbox-prev" aria-label="Previous image">‹</button>
+    <img class="lightbox-image" src="" alt="" />
+    <p class="lightbox-caption"></p>
+    <button class="lightbox-next" aria-label="Next image">›</button>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <p>© 2026 Zehra Erdoğan – Erasmus Travel Gallery</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

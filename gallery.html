@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery – My Erasmus Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">My Erasmus Gallery</div>
+
+    <button class="menu-toggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html" class="active">Gallery</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="page-section">
+      <h1>City Gallery</h1>
+      <p>
+        Choose a city to see more photos from that place. You can also filter
+        cities by country.
+      </p>
+
+      <!-- FILTER BUTTONS -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="slovenia">Slovenia</button>
+        <button class="filter-btn" data-filter="austria">Austria</button>
+        <button class="filter-btn" data-filter="france">France</button>
+        <button class="filter-btn" data-filter="italy">Italy</button>
+        <button class="filter-btn" data-filter="croatia">Croatia</button>
+      </div>
+
+      <!-- CITY COVERS -->
+      <div class="gallery">
+        <a href="bled.html"
+           class="city-card filter-item"
+           data-tags="slovenia bled">
+          <img src="Data/bled1.jpg" alt="Bled, Slovenia" />
+          <h3>Bled, Slovenia</h3>
+        </a>
+
+        <a href="maribor.html"
+           class="city-card filter-item"
+           data-tags="slovenia maribor">
+          <img src="Data/maribor1.jpg" alt="Maribor, Slovenia" />
+          <h3>Maribor, Slovenia</h3>
+        </a>
+
+        <a href="ljubljana.html"
+           class="city-card filter-item"
+           data-tags="slovenia ljubljana">
+          <img src="Data/ljubljana1.jpg" alt="Ljubljana, Slovenia" />
+          <h3>Ljubljana, Slovenia</h3>
+        </a>
+
+        <a href="graz.html"
+           class="city-card filter-item"
+           data-tags="austria graz">
+          <img src="Data/graz1.jpg" alt="Graz, Austria" />
+          <h3>Graz, Austria</h3>
+        </a>
+
+        <a href="vienna.html"
+           class="city-card filter-item"
+           data-tags="austria vienna">
+          <img src="Data/vienna1.jpg" alt="Vienna, Austria" />
+          <h3>Vienna, Austria</h3>
+        </a>
+
+        <a href="paris.html"
+           class="city-card filter-item"
+           data-tags="france paris">
+          <img src="Data/paris1.jpg" alt="Paris, France" />
+          <h3>Paris, France</h3>
+        </a>
+
+        <a href="colmar.html"
+           class="city-card filter-item"
+           data-tags="france colmar">
+          <img src="Data/colmar1.jpg" alt="Colmar, France" />
+          <h3>Colmar, France</h3>
+        </a>
+
+        <a href="trieste.html"
+           class="city-card filter-item"
+           data-tags="italy trieste">
+          <img src="Data/trieste1.jpg" alt="Trieste, Italy" />
+          <h3>Trieste, Italy</h3>
+        </a>
+
+        <a href="venice.html"
+           class="city-card filter-item"
+           data-tags="italy venice">
+          <img src="Data/venice1.jpg" alt="Venice, Italy" />
+          <h3>Venice, Italy</h3>
+        </a>
+
+        <a href="zagreb.html"
+           class="city-card filter-item"
+           data-tags="croatia zagreb">
+          <img src="Data/zagreb1.jpg" alt="Zagreb, Croatia" />
+          <h3>Zagreb, Croatia</h3>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Zehra Erdoğan – Erasmus Travel Gallery</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

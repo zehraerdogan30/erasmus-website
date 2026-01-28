@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Venice – My Erasmus Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="logo">My Erasmus Gallery</div>
+  <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+  <nav class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="gallery.html" class="active">Gallery</a>
+  </nav>
+</header>
+
+<main class="page">
+  <section class="page-section">
+    <h1>Venice, Italy</h1>
+    <p>Canals, bridges and narrow streets.</p>
+
+    <div class="gallery">
+      <article class="photo-card"><img src="Data/venice1.jpg" alt="Venice 1" /></article>
+      <article class="photo-card"><img src="Data/venice2.jpg" alt="Venice 2" /></article>
+      <article class="photo-card"><img src="Data/venice3.jpg" alt="Venice 3" /></article>
+      <article class="photo-card"><img src="Data/venice4.jpg" alt="Venice 4" /></article>
+      <article class="photo-card"><img src="Data/venice5.jpg" alt="Venice 5" /></article>
+      <article class="photo-card"><img src="Data/venice6.jpg" alt="Venice 6" /></article>
+      <article class="photo-card"><img src="Data/venice7.jpg" alt="Venice 7" /></article>
+    </div>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" aria-label="Close slideshow">×</button>
+    <button class="lightbox-prev" aria-label="Previous image">‹</button>
+    <img class="lightbox-image" src="" alt="" />
+    <p class="lightbox-caption"></p>
+    <button class="lightbox-next" aria-label="Next image">›</button>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <p>© 2026 Zehra Erdoğan – Erasmus Travel Gallery</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
